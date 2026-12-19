@@ -18,7 +18,7 @@ Estudiante de Desarrollo de Sistemas Informáticos. Me interesa la programación
 | Área | Tecnologías |
 | :--- | :--- |
 | **Lenguajes** | `C` · `Python` · `Java` · `JavaScript` · `SQL (PostgreSQL)` · `HTML` · `CSS` |
-| **Entorno** | `Artix Linux` · `KDE Plasma` · `LazyVim` · `VS Code` · `Git` · `VirtualBox` |
+| **Entorno** | `Linux` · `KDE Plasma` · `LazyVim` · `VS Code` · `Git` · `VirtualBox` |
 | **Otros** | `Blender` |
 
 ## Habilidades
